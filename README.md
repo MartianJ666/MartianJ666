@@ -48,11 +48,11 @@ I believe reliable engineering comes from clear responsibility boundaries, hones
 
 If you're interested in **backend security architecture**, **AI agent engineering**, **embedded Linux**, or **indie game development** — feel free to reach out via [quastars.com](https://quastars.com) or open an issue!
 
-Contact Me:
-QQ:3459956697
-E-Mail:3459956697@qq.com/martianj@quastars.com
-[WeChat QR-Code](https://github.com/MartianJ666/MartianJ/WeChat.jpg)
-[Bilibili](https://space.bilibili.com/405738368)
+*Contact Me:
+*QQ:3459956697
+*E-Mail:3459956697@qq.com/martianj@quastars.com
+*[WeChat QR-Code](https://github.com/MartianJ666/MartianJ/WeChat.jpg)
+*[Bilibili](https://space.bilibili.com/405738368)
 ---
 
 <details>
@@ -100,10 +100,10 @@ E-Mail:3459956697@qq.com/martianj@quastars.com
 
 如果你也对**后端安全架构、AI Agent 工程化、嵌入式 Linux 或独立游戏开发**感兴趣，欢迎通过 [quastars.com](https://www.quastars.com) 或仓库 Issue 与我交流！
 
-联系我：
-QQ：3459956697
-邮箱：3459956697@qq.com/martianj@quastars.com
-[微信二维码](https://github.com/MartianJ666/MartianJ/WeChat.jpg)
-[B站](https://space.bilibili.com/405738368)
+*联系我：
+*QQ：3459956697
+*邮箱：3459956697@qq.com/martianj@quastars.com
+*[微信二维码](https://github.com/MartianJ666/MartianJ/WeChat.jpg)
+*[B站](https://space.bilibili.com/405738368)
 
 </details>
