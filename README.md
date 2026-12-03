@@ -51,7 +51,7 @@ If you're interested in **backend security architecture**, **AI agent engineerin
 Contact Me:  
 QQ:3459956697  
 E-Mail:3459956697@qq.com/martianj@quastars.com  
-[WeChat QR-Code](https://github.com/MartianJ666/MartianJ/WeChat.jpg)  
+[WeChat QR-Code](https://github.com/MartianJ666/MartianJ/blob/main/WeChat.jpg)  
 [Bilibili](https://space.bilibili.com/405738368)  
 ---  
 
@@ -103,7 +103,7 @@ E-Mail:3459956697@qq.com/martianj@quastars.com
 联系我：  
 QQ：3459956697  
 邮箱：3459956697@qq.com/martianj@quastars.com  
-[微信二维码](https://github.com/MartianJ666/MartianJ/WeChat.jpg)  
+[微信二维码](https://github.com/MartianJ666/MartianJ/blob/main/WeChat.jpg)
 [B站](https://space.bilibili.com/405738368)  
 
 </details>
